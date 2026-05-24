@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+
+    <!-- DaisyUI cdn  -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#ecf0f1] h-[100vh]">
+    <section class="w-sm mx-auto">
+        <div class="bg-white">
+            <div class="flex justify-between p-3 items-center border-b-1">
+                <div class="flex items-center">
+                    <img class="w-10 mr-2" src="./img/Group.png" alt="">
+                    <div>
+                        <h1 class="font-bold">$<span id="main_balance">00</span></h1>
+                        <p>Available Balance</p>
+                    </div>
+                </div>
+                <div>
+                    <button class="btn ">Log Out</button>
+                </div>
+            </div>
+
+            <div class="p-3">
+                <h1 class="font-bold text-2xl mb-2">🔥 Welcome to Payooo!</h1>
+                <p>Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+            </div>
+
+            <!-- grid container  -->
+            <div class="grid grid-cols-3 gap-5 px-3 pb-8 rounded-b-lg mt-8">
+
+                <div id="addMoneyItem" class=" item_box border-x-gray-300 p-3 rounded-lg bg-[#ecf0f1] cursor-pointer">
+                    <img class="mx-auto cursor-pointer" src="./img/money1.png" alt="">
+                    <h1 class="text-center cursor-pointer">Add Money</h1>
+                </div>
+
+                <div id="cashOutItem" class=" item_box border-x-gray-300 p-3 rounded-lg bg-[#ecf0f1] cursor-pointer">
+                    <img class="mx-auto cursor-pointer" src="./img/money1.png" alt="">
+                    <h1 class="text-center cursor-pointer">Cashout</h1>
+                </div>
+
+                <div id="Transfer_money_container"
+                    class=" item_box border-x-gray-300 p-3 rounded-lg bg-[#ecf0f1] cursor-pointer">
+                    <img class="mx-auto cursor-pointer" src="./img/money1.png" alt="">
+                    <h1 class="text-center cursor-pointer">Transfer Money</h1>
+                </div>
+
+                <div id="get_bonus" class="item_box border-x-gray-300 p-3 rounded-lg bg-[#ecf0f1] cursor-pointer">
+                    <img class="mx-auto cursor-pointer" src="./img/money1.png" alt="">
+                    <h1 class="text-center cursor-pointer">Get Bonus</h1>
+                </div>
+
+                <div id="pay_bill" class="item_box border-x-gray-300 p-3 rounded-lg bg-[#ecf0f1] cursor-pointer">
+                    <img class="mx-auto cursor-pointer" src="./img/money1.png" alt="">
+                    <h1 class="text-center cursor-pointer">Pay Bill</h1>
+                </div>
+
+                <div id="Transactions" class="item_box border-x-gray-300 p-3 rounded-lg bg-[#ecf0f1] cursor-pointer">
+                    <img class="mx-auto cursor-pointer" src="./img/money1.png" alt="">
+                    <h1 class="text-center cursor-pointer">Transactions</h1>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- form section  -->
+
+        <section>
+            <!-- add money form  -->
+            <div id="Add_money_container" class="mt-8 box">
+                <h1>Add Money</h1>
+                <div class="p-2 bg-white px-2 py-5 rounded-lg mt-5">
+                    <div>
+                        <label class="font-semibold" for="Mobile">Mobile Number</label>
+                        <input id="Mobile_number"
+                            class="mb-2  block p-2 rounded-3xl border-0 outline-none bg-[#ecf0f1] w-full" type="text"
+                            placeholder="Enter your number">
+                    </div>
+
+                    <div>
+                        <label class="font-semibold" for="Mobile">Amount to Add</label>
+                        <input id="Amount_to_add"
+                            class="mb-2  block p-2 rounded-3xl border-0 outline-none bg-[#ecf0f1] w-full" type="text"
+                            placeholder="Add Amount to withdraw">
+                    </div>
+
+                    <div>
+                        <label class="font-semibold" for="Mobile">Pin Number</label>
+                        <input id="pin_number"
+                            class="mb-2  block p-2 rounded-3xl border-0 outline-none bg-[#ecf0f1] w-full" type="text"
+                            placeholder="Enter 4 digit pin number">
+                    </div>
+
+                    <div>
+                        <button id="add_money_btn"
+                            class="btn bg-[#3498db] mt-5 w-full font-semibold text-white rounded-3xl box-border">Add
+                            Money
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- cash out form  -->
+            <div id="Cash_Out_container" class="mt-8 box hidden">
+                <h1>Cash Out</h1>
+                <div class="p-2 bg-white px-2 py-5 rounded-lg mt-5">
+                    <div>
+                        <label class="font-semibold" for="Mobile">Agent Number</label>
+                        <input id="agent_number"
+                            class="mb-2  block p-2 rounded-3xl border-0 outline-none bg-[#ecf0f1] w-full" type="text"
+                            placeholder="Enter your number">
+                    </div>
+
+                    <div>
+                        <label class="font-semibold" for="Mobile">Amount</label>
+                        <input id="cash_out_Amount"
+                            class="mb-2  block p-2 rounded-3xl border-0 outline-none bg-[#ecf0f1] w-full" type="text"
+                            placeholder="Add Amount to withdraw">
+                    </div>
+
+                    <div>
+                        <label class="font-semibold" for="Mobile">Pin Number</label>
+                        <input id="cash_out_pin"
+                            class="mb-2  block p-2 rounded-3xl border-0 outline-none bg-[#ecf0f1] w-full" type="text"
+                            placeholder="Enter 4 digit pin number">
+                    </div>
+
+                    <div>
+                        <button id="cash_Out_btn"
+                            class="btn bg-[#3498db] mt-5 w-full font-semibold text-white rounded-3xl box-border">Withdraw
+                            Money
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transfer Money  -->
+
+            <div id="Transfer_Money_container" class="mt-8 box hidden">
+                <h1>Transfer Money</h1>
+                <div class="p-2 bg-white px-2 py-5 rounded-lg mt-5">
+                    <div>
+                        <label class="font-semibold" for="Mobile">User Account Number</label>
+                        <input id="Transfer_Money_number"
+                            class="mb-2  block p-2 rounded-3xl border-0 outline-none bg-[#ecf0f1] w-full" type="text"
+                            placeholder="Enter your number">
+                    </div>
+
+                    <div>
+                        <label class="font-semibold" for="Mobile">Amount</label>
+                        <input id="Transfer_Money_Amount"
+                            class="mb-2  block p-2 rounded-3xl border-0 outline-none bg-[#ecf0f1] w-full" type="text"
+                            placeholder="Add Amount to withdraw">
+                    </div>
+
+                    <div>
+                        <label class="font-semibold" for="Mobile">Pin Number</label>
+                        <input id="Transfer_Money_pin"
+                            class="mb-2  block p-2 rounded-3xl border-0 outline-none bg-[#ecf0f1] w-full" type="text"
+                            placeholder="Enter 4 digit pin number">
+                    </div>
+
+                    <div>
+                        <button id="Transfer_Money_btn"
+                            class="btn bg-[#3498db] mt-5 w-full font-semibold text-white rounded-3xl box-border">Withdraw
+                            Money
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </section>
+
+    <script src="./script/home.js"></script>
+</body>
+
+</html>

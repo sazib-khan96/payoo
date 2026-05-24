@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo</title>
+
+    <!-- DaisyUI cdn  -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#ecf0f1] h-[100vh] flex justify-center items-center">
+    <section class="w-sm mx-auto ">
+        <div class="bg-[url(../img/bg.png)] bg-cover bg-no-repeat h-[150px] flex items-center justify-center">
+            <img class="mx-auto" src="./img/Group.png" alt="">
+        </div>
+        <div class="form px-5 py-8 bg-white rounded-lg shadow-sm">
+            <div>
+                <label class="font-semibold" for="Mobile">Mobile Number</label>
+                <input id="phone-number" class="mb-2  block p-2 rounded-3xl border-0 outline-none bg-[#ecf0f1] w-full"
+                    type="text" placeholder="Enter your number">
+            </div>
+            <div>
+                <label class="font-semibold" for="pin">Pin Number</label>
+                <input id="pin_number" class="block p-2 rounded-3xl border-0 outline-none bg-[#ecf0f1] w-full "
+                    type="text" placeholder="Enter your pin">
+            </div>
+            <div>
+                <button id="sign_in_btn"
+                    class="btn bg-[#3498db] mt-5 w-full font-semibold text-white rounded-3xl box-border">Sign
+                    In</button>
+            </div>
+            <div class="flex items-center justify-between mt-2 px-5">
+                <button>Sign Up</button>
+                <h1>Reset password</h1>
+            </div>
+
+        </div>
+    </section>
+    <script src="./script/index.js"></script>
+</body>
+
+</html>
